@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/
+
+#training files
+*.h5
+*.joblib
+
+#dataset
+processed_data_scaled.csv
+processed_data.csv
